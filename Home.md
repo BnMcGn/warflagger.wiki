@@ -11,6 +11,8 @@ This wiki is for documentation and discussion of the <http://warflagger.net/> fo
 
 WarFlagger is designed to promote good conversation in a number of different situations. There will also be a number of problems and vulnerabilities that arise, especially as WarFlagger becomes a trusted resource. Discussions of the pros, cons and dark corners go in the [[Scenarios]] section.
 
+Blue Sky stuff and other future work can be found in [[Scenarios]]
+
 # Nuts and Bolts
 
 Technical discussions relating to WarFlagger
