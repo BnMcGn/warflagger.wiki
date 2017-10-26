@@ -1,0 +1,1 @@
+A user may create multiple accounts, then mutually upvote his own posts or create the appearance of a consensus attack upon another user. What can we do about this?
