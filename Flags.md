@@ -1,13 +1,13 @@
 
 # Negative
 
-[[Spam]] [[Inflammatory]] [[Disagree]] [[Dislike]] [[LanguageWarning]] [[Disturbing]] [[AlreadyAnswered]] [[LogicalFallacy]] [[NeedsReference]] [[RaiseQuestion]] [[OutOfBounds]] 
+[[Flag:Spam]] [[Flag:Inflammatory]] [[Flag:Disagree]] [[Flag:Dislike]] [[Flag:LanguageWarning]] [[Flag:Disturbing]] [[Flag:AlreadyAnswered]] [[Flag:LogicalFallacy]] [[Flag:NeedsReference]] [[Flag:RaiseQuestion]] [[Flag:OutOfBounds]] 
 # Positive
 
-[[Funny]] [[Agree]] [[Like]] [[Interesting]] 
+[[Flag:Funny]] [[Flag:Agree]] [[Flag:Like]] [[Flag:Interesting]] 
 # Statements
 
-[[EyeWitness]] [[AmQualified]] [[SecondHand]] [[Anecdotal]] [[Evidence]] [[Disclosure]] 
+[[Flag:EyeWitness]] [[Flag:AmQualified]] [[Flag:SecondHand]] [[Flag:Anecdotal]] [[Flag:Evidence]] [[Flag:Disclosure]] 
 # Custodial
 
-[[Redundant]] [[OutOfDate]] [[Retraction]] [[Correction]] [[IncorrectFlag]] [[FlagAbuse]] [[Offtopic]] [[Arcane]] [[SameThing]]
+[[Flag:Redundant]] [[Flag:OutOfDate]] [[Flag:Retraction]] [[Flag:Correction]] [[Flag:IncorrectFlag]] [[Flag:FlagAbuse]] [[Flag:Offtopic]] [[Flag:Arcane]] [[Flag:SameThing]]
