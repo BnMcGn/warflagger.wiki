@@ -1,0 +1,1 @@
+An example of WarFlagger usage to review a news article
