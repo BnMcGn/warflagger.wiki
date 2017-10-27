@@ -1,0 +1,1 @@
+It is possible that money will be offered to established members of the community in exchange for product promotion or other less obvious purposes. What responses are available for this problem?

@@ -1,0 +1,1 @@
+Can you trust the owner(s) of WarFlagger to be unbiased?
