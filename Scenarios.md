@@ -5,6 +5,7 @@
 ## Basic Usage
 
 [[Checking the News]]
+
 [[Guidelines for Moderating]]
 
 ## Attacks
