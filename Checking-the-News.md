@@ -10,5 +10,5 @@ You may also realize that you know of another article that addresses a matter of
 
 On occasion you will see that a journalist has interviewed someone to whom you have access. People sometimes feel that they have been misrepresented by the interviewer. You have a chance, as a member of the WarFlagger community, to remedy this problem. The tool you use is the [[Flag:SecondHand]] flag. Go to your aquaintance and ask if he or she feels that the journalist's representation was accurate. Select the quote in the article and flag it with [[Flag:SecondHand]], then use the VoteValue and Comment fields to indicate the approval or reservations of your aquaintance. This will be used, based on your reputation in the community, to validate the actions of the journalist.
 
-[[Flag:SecondHand]] can also be used to add your own interviewing to the article. It's not necessary that your source be interviewed by the original journalist. You may add your own anecdotal evidence with the [[Flag:EyeWitness]] flag.
+[[Flag:SecondHand]] can also be used to add the results of your own interviewing to the article. It's not necessary that your source be interviewed by the original journalist. You may add your own anecdotal evidence with the [[Flag:EyeWitness]] flag.
 
