@@ -10,8 +10,8 @@ Stackexchange is designed for clear questions with a single best answer. WarFlag
 
 ## Reddit 
 
-Reddit is based on a straight forward up/down vote system. WarFlagger is at the other end of the complexity spectrum. OpinML comments have an excerpt field to allow commenters to pinpoint the item of discussion in the source text. There is a flag field - like that of slashdot - to specify the nature of your disagreement or approval. There is also a votevalue field, to further tune what you mean to say.
-Reddit, on the vote scoring side, is (AFAIK) a simple democracy. If the majority vote something up it goes up. If most people dislike it, it disappears. Warflagger acknowledges that some discussions will never reach consensus and that the minority should be heard. It is meant for cases of idealogical dispute, where partisan debaters are expected not only to eternally disagree, but also to maliciously sabotage the debate. (Note: at the time of this writing, the warflagger scoring system has not been implemented. Even when implemented, I don't expect it to be initially invulnerable.)
+Reddit is based on a straight forward up/down vote system. WarFlagger is at the other end of the complexity spectrum. OpinML comments have an excerpt field to allow commenters to pinpoint the item of discussion in the source text. There is a flag field - like that of slashdot - to specify the nature of your disagreement or approval. There is also a VoteValue field, to further tune what you mean to say.
+While it does have a Controversial tab, Reddit's main view is a simple democracy. Most of the time [[Democracy]] works well for a discussion, but every once in a while, it's very important that we hear the less popular voices. One of WarFlagger's main goals is to reassure minority parties that their point of view will be represented.
 
 ## Wikipedia
 
@@ -19,5 +19,5 @@ Wikipedia's goal is to present all the facts on a topic in a professional manner
 
 ## Snopes
 
-Warflagger could be described as a crowdsourced snopes.
+Warflagger could be described as a crowdsourced Snopes. The community decides how it will frame the questions and how far to pursue the answers.
 
