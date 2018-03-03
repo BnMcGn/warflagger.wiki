@@ -10,7 +10,7 @@ However, not every statement that has an inflammatory effect on a conversation s
 
 - The truth can hurt. Ask yourself if a comment is raising ire because it is uncomfortable, or because it is genuinely unkind in tone.
 - Remember that most of us hold our opponents to a higher standard of kindness than we do our allies. For example, you might find it funny when someone mangles the name of your most loathed politician into an insult, but someone else out there will find it offensive. Hold your own side to the same standard that you use for opponents.
-- Wrong isn't the same as inflammatory. If a user has made an unsupported allegation, [[Flag:NeedsEvidence] might do more to keep the conversation flowing.
+- Wrong isn't the same as inflammatory. If a user has made an unsupported allegation, [[Flag:NeedsEvidence]] might do more to keep the conversation flowing.
 - Has the author of the comment used an abusive manner to say something that is true or worthwhile? You might double flag it. Use a positive flag such as [[Flag:Interesting]] or [[Flag:Agree]] and a negative [[Flag:Inflammatory]]. The author has said something worthwhile, but could have used a more constructive tone.
 
 It is important that WarFlagger separate incorrectness from bad behavior. We don't want to punish people for defending ideas that turn out to be wrong. Exploration of wrong ideas will help us to understand right ideas better. It will also educate those who explore them. Bad behavior will, however, hinder exploration. This is why there are different flags for different kinds of wrong.
